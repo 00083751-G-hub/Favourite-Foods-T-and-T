@@ -1,0 +1,134 @@
+<!DOCTYPE html> <!--This is the DTD for html 5 -->
+
+<html lang="en-US"> <!--The root tag -->
+<head> <!--Information about the page here, CSS links, characterset, etc. Not shown in the browser -->
+  <meta charset="UTF-8"> <!-- Sets character encoding to UTF-8 for most human written languages -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favourite Foods of Trinidad and Tobago</title> <!-- Sets page title shown in browser tab and bookmarks -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body> <!-- Holds all content that displays on the page -->
+	
+<header> 
+  <h1>Favourite Foods in Trinidad &amp; Tobago</h1>
+  <img src="Images/FoodsInT&T.webp" alt="Foods In T&ampT" width="1100" height="450">
+</header>
+  
+<nav>
+    <ul>
+      <!-- Hyperlinks (absolute URLs) -->
+      <li><a href="https://www.visittrinidad.tt" target="_blank">Visit Trinidad</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Trinidad_and_Tobago_cuisine" target="_blank">Cuisine</a></li>
+      <li><a href="https://www.youtube.com/c/TriniCookingwithNatasha/videos" target="_blank">Cooking YouTube Channel</a></li>
+    </ul>
+</nav>
+    
+<section id="intro">
+  <h2>Introduction</h2>
+  <article>
+    <h2>Trinidad and Tobago Food Culture</h2>
+    <p>
+      In Trinidad and Tobago, food is an important part of our culture and daily life. 
+      Families often gather for <strong>Sunday lunch</strong>, which shows how meals bring relatives together. 
+      Street foods like doubles are enjoyed on busy mornings, and I think they are <em>special</em> because they are quick and flavourful. 
+      During festive occasions, traditional dishes such as callaloo add richness to the meal, and I would <mark>highlight</mark> them as a symbol of our traditions. 
+      To me, the foods of Trinidad and Tobago represent comfort, pride, and the joy of coming together.</p>
+  </article>
+</section>
+
+  <!-- List -->
+  <section id="foods">
+    <h2>My Favourite Foods</h2>
+    <ul>
+      <li>Doubles- I enjoy this in the <strong>morning</strong> as a quick <em>breakfast</em> on my way to college or work.</li>
+      <li>Pelau- I usually eat this for <strong>Sunday lunch</strong> with my family. I believe it brings my family together.</li>
+      <li>Callaloo- I like this during <mark>festive occasions</mark> because it makes the meal feels complete. I eat it along with <strong>macaronie pie and stew chicken</strong> on Sundays.</li>
+      <li>Bus Up shot- I eat this for <strong>lunch or dinner</strong>,especially with curry, and it is one of my favourite food.</li>
+    </ul>
+  </section>
+  
+  <!-- Table -->
+  <section id="table">
+  <h2>Favourite Local Foods</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Food</th>
+        <th>Description</th>
+        <th>Image</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Doubles</td>
+        <td>Popular street food made with fried flatbread and curried chickpeas, often eaten for breakfast.</td>
+        <td><img src="Images/trinidad-doubles_.jpg" alt="Doubles" width="250"></td>
+      </tr>
+      <tr>
+        <td>Pelau</td>
+        <td>One-pot dish of rice, pigeon peas, and meat cooked in coconut milk, a Sunday lunch favourite.</td>
+        <td><img src="Images/pelau.jpg" alt="Pelau" width="250"></td>
+      </tr>
+      <tr>
+        <td>Callaloo</td>
+        <td>Rich soup made with dasheen leaves, okra, and coconut milk, often served with crab or meat.</td>
+        <td><img src="Images/Callaloo.png" alt="Callaloo" width="250"></td>
+      </tr>
+      <tr>
+        <td>Bus‑up‑Shut (Paratha Roti)</td>
+        <td>Soft, flaky roti torn into pieces and served with curry, a popular lunch or dinner choice.</td>
+        <td><img src="Images/Buss_up_shut.jpg" alt="Buss Up Shut" width="250"></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+	
+<!-- FORM -->
+<section id="form">
+  <h3>Share your Favourite Food</h3>
+  <form action="#" method="post">
+    <!-- Text Inputs -->
+    <label for="name">Your Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="food">Favourite Local Food:</label><br>
+    <input type="text" id="food" name="food" required><br><br>
+
+    <!-- Radio Buttons -->
+    <p>How often do you eat local foods?</p>
+    <input type="radio" id="daily" name="frequency" value="Daily">
+    <label for="daily">Daily</label><br>
+    <input type="radio" id="weekly" name="frequency" value="Weekly">
+    <label for="weekly">Weekly</label><br>
+    <input type="radio" id="occasionally" name="frequency" value="Occasionally">
+    <label for="occasionally">Occasionally</label><br><br>
+
+    <!-- Checkboxes -->
+    <p>Which foods do you enjoy?</p>
+    <input type="checkbox" id="doubles" name="foods" value="Doubles">
+    <label for="doubles">Doubles</label><br>
+    <input type="checkbox" id="pelau" name="foods" value="Pelau">
+    <label for="pelau">Pelau</label><br>
+    <input type="checkbox" id="callaloo" name="foods" value="Callaloo">
+    <label for="callaloo">Callaloo</label><br>
+    <input type="checkbox" id="roti" name="foods" value="Roti">
+    <label for="roti">Buss up Shut</label><br><br>
+	
+	<label for="comments">Additional Comments:</label><br>
+    <textarea id="comments" name="comments" rows="4" cols="50" placeholder="What are your thoughts? Write it here..."></textarea><br><br>
+
+    <!-- Submit Button -->
+    <button type="submit" id="submit-btn">Submit</button>
+	<button type="reset" class="button-reset">Reset</button>
+  </form>
+</section>
+
+
+<footer>
+	<hr>
+    <p>&copy; 2025 Favourite Foods in Trinidad and Tobago | Created by <em>Shania Katwaroo</em></p>
+  </footer>
+  
+</body>
+</html>
